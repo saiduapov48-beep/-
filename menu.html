@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню - Sarayshyq</title>
+  <meta name="description" content="Меню ресторана Sarayshyq - традиционные блюда казахской кухни">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+  <header class="header scrolled" id="header">
+    <div class="header-container">
+      <a href="../index.html" class="logo">
+        <img src="../images/logo.png" alt="Sarayshyq">
+        <span class="logo-text">Sarayshyq</span>
+      </a>
+      <button class="menu-toggle" aria-label="Открыть меню" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Главная</a></li>
+          <li><a href="about.html" class="nav-link">О нас</a></li>
+          <li><a href="menu.html" class="nav-link active">Меню</a></li>
+          <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+          <li><a href="login.html" class="nav-link">Вход</a></li>
+        </ul>
+        <a href="contacts.html" class="nav-cta">Забронировать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-header">
+      <div class="page-header-content">
+        <span class="section-label">Кулинария</span>
+        <h1 class="page-title">Наше меню</h1>
+        <p class="page-subtitle">Традиционные блюда казахской кухни</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="menu-columns">
+          <div>
+            <div class="menu-category">
+              <h2 class="menu-category-title">Горячие блюда</h2>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Бешбармак</h3>
+                  <p class="menu-item-desc">Традиционное казахское блюдо из отварной конины или баранины с домашней лапшой</p>
+                </div>
+                <span class="menu-item-price">4 500 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Куырдак</h3>
+                  <p class="menu-item-desc">Жаркое из бараньих субпродуктов с луком и картофелем</p>
+                </div>
+                <span class="menu-item-price">3 200 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Казы</h3>
+                  <p class="menu-item-desc">Традиционная конская колбаса, приготовленная по старинному рецепту</p>
+                </div>
+                <span class="menu-item-price">3 800 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Сорпа</h3>
+                  <p class="menu-item-desc">Наваристый бульон из баранины с овощами</p>
+                </div>
+                <span class="menu-item-price">1 800 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Манты</h3>
+                  <p class="menu-item-desc">Большие паровые пельмени с бараниной и луком</p>
+                </div>
+                <span class="menu-item-price">2 500 ₸</span>
+              </article>
+            </div>
+
+            <div class="menu-category">
+              <h2 class="menu-category-title">Плов и блюда из риса</h2>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Плов по-казахски</h3>
+                  <p class="menu-item-desc">Рис с бараниной, морковью и специями, приготовленный в казане</p>
+                </div>
+                <span class="menu-item-price">3 500 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Плов с курицей</h3>
+                  <p class="menu-item-desc">Традиционный плов с нежной курицей и восточными специями</p>
+                </div>
+                <span class="menu-item-price">2 800 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Наурыз-коже</h3>
+                  <p class="menu-item-desc">Традиционный праздничный суп из семи ингредиентов</p>
+                </div>
+                <span class="menu-item-price">2 200 ₸</span>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <div class="menu-category">
+              <h2 class="menu-category-title">Выпечка</h2>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Баурсаки</h3>
+                  <p class="menu-item-desc">Традиционные жареные пончики из дрожжевого теста</p>
+                </div>
+                <span class="menu-item-price">800 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Шелпек</h3>
+                  <p class="menu-item-desc">Тонкие лепёшки, жаренные в масле</p>
+                </div>
+                <span class="menu-item-price">600 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Самса</h3>
+                  <p class="menu-item-desc">Слоёные пирожки с бараниной и луком</p>
+                </div>
+                <span class="menu-item-price">700 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Тандырная лепёшка</h3>
+                  <p class="menu-item-desc">Свежеиспечённый хлеб из тандыра</p>
+                </div>
+                <span class="menu-item-price">500 ₸</span>
+              </article>
+            </div>
+
+            <div class="menu-category">
+              <h2 class="menu-category-title">Напитки</h2>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Кумыс</h3>
+                  <p class="menu-item-desc">Традиционный напиток из кобыльего молока</p>
+                </div>
+                <span class="menu-item-price">1 200 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Шубат</h3>
+                  <p class="menu-item-desc">Кисломолочный напиток из верблюжьего молока</p>
+                </div>
+                <span class="menu-item-price">1 000 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Айран</h3>
+                  <p class="menu-item-desc">Освежающий кисломолочный напиток</p>
+                </div>
+                <span class="menu-item-price">500 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Чай с молоком</h3>
+                  <p class="menu-item-desc">Казахский чай со сливками</p>
+                </div>
+                <span class="menu-item-price">400 ₸</span>
+              </article>
+            </div>
+
+            <div class="menu-category">
+              <h2 class="menu-category-title">Десерты</h2>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Чак-чак</h3>
+                  <p class="menu-item-desc">Сладость из теста с мёдом</p>
+                </div>
+                <span class="menu-item-price">900 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Курт</h3>
+                  <p class="menu-item-desc">Традиционный сушёный творог</p>
+                </div>
+                <span class="menu-item-price">600 ₸</span>
+              </article>
+              <article class="menu-item">
+                <div class="menu-item-info">
+                  <h3 class="menu-item-name">Иримшик</h3>
+                  <p class="menu-item-desc">Сладкий творожный десерт</p>
+                </div>
+                <span class="menu-item-price">700 ₸</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm section-cream">
+      <div class="container text-center">
+        <p class="menu-note">* Цены указаны в тенге. Меню может изменяться в зависимости от сезона.</p>
+        <p class="menu-note menu-note-spacing">Для заказа банкетного меню, пожалуйста, свяжитесь с нами по телефону.</p>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <span class="section-label">Бронирование</span>
+        <h2 class="cta-title">Попробуйте наши блюда</h2>
+        <p class="cta-text">Забронируйте столик и насладитесь аутентичной казахской кухней в уникальной атмосфере</p>
+        <a href="contacts.html" class="btn btn-outline-light">Забронировать столик</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="../images/logo.png" alt="Sarayshyq" class="footer-logo">
+          <p>Ресторан традиционной казахской кухни в самом сердце Атырау.</p>
+        </div>
+        <div class="footer-section">
+          <h4 class="footer-heading">Навигация</h4>
+          <ul class="footer-list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 class="footer-heading">Контакты</h4>
+          <ul class="footer-list">
+            <li>г. Атырау, Казахстан</li>
+            <li>+7 (7122) XXX-XXX</li>
+            <li>info@sarayshyq.kz</li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 class="footer-heading">Режим работы</h4>
+          <ul class="footer-list">
+            <li>Пн - Чт: 11:00 - 23:00</li>
+            <li>Пт - Сб: 11:00 - 00:00</li>
+            <li>Вс: 12:00 - 22:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2025 Ресторан Sarayshyq. Все права защищены.</p>
+        <p>Сделано с любовью в Атырау</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

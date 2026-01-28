@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас - Sarayshyq</title>
+  <meta name="description" content="История и философия ресторана Sarayshyq - традиционная казахская кухня в Атырау">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+  <header class="header scrolled" id="header">
+    <div class="header-container">
+      <a href="../index.html" class="logo">
+        <img src="../images/logo.png" alt="Sarayshyq">
+        <span class="logo-text">Sarayshyq</span>
+      </a>
+      <button class="menu-toggle" aria-label="Открыть меню" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Главная</a></li>
+          <li><a href="about.html" class="nav-link active">О нас</a></li>
+          <li><a href="menu.html" class="nav-link">Меню</a></li>
+          <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+          <li><a href="login.html" class="nav-link">Вход</a></li>
+        </ul>
+        <a href="contacts.html" class="nav-cta">Забронировать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-header">
+      <div class="page-header-content">
+        <span class="section-label">Знакомьтесь</span>
+        <h1 class="page-title">О ресторане</h1>
+        <p class="page-subtitle">История, традиции и гостеприимство</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-content">
+            <span class="section-label">Наша история</span>
+            <h2>Sarayshyq</h2>
+            <p>Название нашего ресторана происходит от древнего города Сарайшык — столицы Ногайской Орды, располагавшейся на территории современного Казахстана. Этот город был важным торговым и культурным центром на Великом Шёлковом пути.</p>
+            <p>Мы воссоздали атмосферу того времени, когда гостеприимство было священной традицией, а каждый гость почитался как посланник небес. Наш ресторан — это мост между славным прошлым и современностью.</p>
+            <p>С момента открытия мы стремимся сохранять и передавать богатое культурное наследие казахского народа через аутентичную кухню и неповторимую атмосферу.</p>
+          </div>
+          <div class="about-image-stack">
+            <img src="../images/1.jpg" alt="Главный зал ресторана">
+            <img src="../images/2.jpg" alt="Расписной потолок">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-block">
+      <div class="container container-narrow">
+        <p class="quote-text">"Мы верим, что еда объединяет людей, а гостеприимство создаёт воспоминания на всю жизнь"</p>
+        <span class="quote-author">Философия Sarayshyq</span>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label">Атмосфера</span>
+          <h2 class="section-title">Уникальный интерьер</h2>
+          <p class="section-subtitle">Каждая деталь нашего ресторана — это произведение искусства, созданное руками мастеров</p>
+        </div>
+        <div class="gallery-bento">
+          <div class="gallery-bento-item image-reveal">
+            <img src="../images/4.jpg" alt="Зал ресторана со сценой">
+          </div>
+          <div class="gallery-bento-item image-reveal">
+            <img src="../images/3.jpg" alt="Декоративные люстры">
+          </div>
+          <div class="gallery-bento-item image-reveal">
+            <img src="../images/5.jpg" alt="Уютный уголок">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cream">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-number">01</div>
+            <h3 class="feature-title">Резьба по дереву</h3>
+            <p class="feature-text">Колонны и элементы декора украшены традиционной казахской резьбой, выполненной вручную местными мастерами.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-number">02</div>
+            <h3 class="feature-title">Расписные потолки</h3>
+            <p class="feature-text">Потолки украшены яркими орнаментами, вдохновлёнными традиционным казахским искусством и символикой.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-number">03</div>
+            <h3 class="feature-title">Авторские люстры</h3>
+            <p class="feature-text">Кованые люстры с элементами национального орнамента создают тёплое и уютное освещение.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <span class="section-label">Приглашаем</span>
+        <h2 class="cta-title">Станьте нашим гостем</h2>
+        <p class="cta-text">Забронируйте столик и окунитесь в атмосферу настоящего казахского гостеприимства</p>
+        <a href="contacts.html" class="btn btn-outline-light">Забронировать столик</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="../images/logo.png" alt="Sarayshyq" class="footer-logo">
+          <p>Ресторан традиционной казахской кухни в самом сердце Атырау.</p>
+        </div>
+        <div class="footer-section">
+          <h4 class="footer-heading">Навигация</h4>
+          <ul class="footer-list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 class="footer-heading">Контакты</h4>
+          <ul class="footer-list">
+            <li>г. Атырау, Казахстан</li>
+            <li>+7 (7122) XXX-XXX</li>
+            <li>info@sarayshyq.kz</li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 class="footer-heading">Режим работы</h4>
+          <ul class="footer-list">
+            <li>Пн - Чт: 11:00 - 23:00</li>
+            <li>Пт - Сб: 11:00 - 00:00</li>
+            <li>Вс: 12:00 - 22:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2025 Ресторан Sarayshyq. Все права защищены.</p>
+        <p>Сделано с любовью в Атырау</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

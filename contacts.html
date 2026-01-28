@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты - Sarayshyq</title>
+  <meta name="description" content="Контакты и бронирование столика в ресторане Sarayshyq в Атырау">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+  <header class="header scrolled" id="header">
+    <div class="header-container">
+      <a href="../index.html" class="logo">
+        <img src="../images/logo.png" alt="Sarayshyq">
+        <span class="logo-text">Sarayshyq</span>
+      </a>
+      <button class="menu-toggle" aria-label="Открыть меню" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Главная</a></li>
+          <li><a href="about.html" class="nav-link">О нас</a></li>
+          <li><a href="menu.html" class="nav-link">Меню</a></li>
+          <li><a href="contacts.html" class="nav-link active">Контакты</a></li>
+          <li><a href="login.html" class="nav-link">Вход</a></li>
+        </ul>
+        <a href="contacts.html" class="nav-cta">Забронировать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-header">
+      <div class="page-header-content">
+        <span class="section-label">Связь</span>
+        <h1 class="page-title">Контакты</h1>
+        <p class="page-subtitle">Мы всегда рады вашему визиту</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-split">
+          <div>
+            <span class="section-label">Информация</span>
+            <h2 class="contact-title">Как нас найти</h2>
+            
+            <div class="contact-info-block">
+              <p class="contact-label">Адрес</p>
+              <p class="contact-value">г. Атырау, Казахстан</p>
+            </div>
+            
+            <div class="contact-info-block">
+              <p class="contact-label">Телефон</p>
+              <p class="contact-value"><a href="tel:+77122000000">+7 (7122) XXX-XXX</a></p>
+            </div>
+            
+            <div class="contact-info-block">
+              <p class="contact-label">Email</p>
+              <p class="contact-value"><a href="mailto:info@sarayshyq.kz">info@sarayshyq.kz</a></p>
+            </div>
+            
+            <div class="contact-info-block">
+              <p class="contact-label">Режим работы</p>
+              <p class="contact-value">Пн - Чт: 11:00 - 23:00</p>
+              <p class="contact-value">Пт - Сб: 11:00 - 00:00</p>
+              <p class="contact-value">Вс: 12:00 - 22:00</p>
+            </div>
+
+            <div class="booking-info">
+              <h3 class="booking-title">Бронирование</h3>
+              <p class="booking-text">Для бронирования столика или заказа банкета, пожалуйста, позвоните нам или заполните форму обратной связи. Мы свяжемся с вами в ближайшее время.</p>
+            </div>
+          </div>
+
+          <div>
+            <span class="section-label">Напишите нам</span>
+            <h2 class="contact-title">Форма бронирования</h2>
+            
+            <form class="form" action="#" method="POST">
+              <div class="form-group">
+                <label class="form-label" for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" class="form-input" required placeholder="Введите ваше имя">
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone" class="form-input" required placeholder="+7 (___) ___-__-__">
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="date">Дата посещения</label>
+                <input type="date" id="date" name="date" class="form-input" required>
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="guests">Количество гостей</label>
+                <input type="number" id="guests" name="guests" class="form-input" min="1" max="50" placeholder="Укажите количество гостей">
+              </div>
+              
+              <div class="form-group">
+                <label class="form-label" for="message">Пожелания</label>
+                <textarea id="message" name="message" class="form-textarea" placeholder="Опишите ваши пожелания..."></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-full">Отправить заявку</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cream">
+      <div class="container">
+        <div class="gallery-bento">
+          <div class="gallery-bento-item image-reveal">
+            <img src="../images/1.jpg" alt="Главный зал ресторана">
+          </div>
+          <div class="gallery-bento-item image-reveal">
+            <img src="../images/4.jpg" alt="Зал со сценой">
+          </div>
+          <div class="gallery-bento-item image-reveal">
+            <img src="../images/5.jpg" alt="Уютный уголок">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="../images/logo.png" alt="Sarayshyq" class="footer-logo">
+          <p>Ресторан традиционной казахской кухни в самом сердце Атырау.</p>
+        </div>
+        <div class="footer-section">
+          <h4 class="footer-heading">Навигация</h4>
+          <ul class="footer-list">
+            <li><a href="../index.html">Главная</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 class="footer-heading">Контакты</h4>
+          <ul class="footer-list">
+            <li>г. Атырау, Казахстан</li>
+            <li>+7 (7122) XXX-XXX</li>
+            <li>info@sarayshyq.kz</li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4 class="footer-heading">Режим работы</h4>
+          <ul class="footer-list">
+            <li>Пн - Чт: 11:00 - 23:00</li>
+            <li>Пт - Сб: 11:00 - 00:00</li>
+            <li>Вс: 12:00 - 22:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2025 Ресторан Sarayshyq. Все права защищены.</p>
+        <p>Сделано с любовью в Атырау</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
